@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- Define o tipo de documento como HTML5 -->
+
+<html lang="pt-BR">
+<!-- Define o idioma do documento como português do Brasil -->
+
+<head>
+  <!-- Cabeçalho do documento: metadados, título e links de estilos -->
+  <meta charset="UTF-8">
+  <!-- Define a codificação dos caracteres para suportar acentos corretamente -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Ajusta o layout para ficar responsivo em diferentes tamanhos de tela -->
+  <title>Lanchonete Unidade Polo — Bem-vindo</title>
+  <!-- Título da aba do navegador -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Otimiza a conexão com o servidor de fontes do Google -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Otimiza e permite requisições cross-origin para as fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Importa a fonte "Poppins" com diversos pesos para usar no site -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Vincula o arquivo de estilos principal do site -->
+</head>
+
+<body>
+  <!-- Corpo do documento: conteúdo visível da página -->
+
+  <header class="topbar">
+    <!-- Barra superior com marca e navegação -->
+    <div class="brand">
+      <!-- Área da marca -->
+      <span class="logo">🍏</span>
+      <!-- Ícone da marca -->
+      <h1 class="site-title">Lanchonete Unidade Polo</h1>
+      <!-- Título exibido no topo do site -->
+    </div>
+
+    <nav class="nav">
+      <!-- Menu de navegação -->
+      <a class="nav-link active" href="index.html">Início</a>
+      <!-- Link para a página inicial, destacado como ativo -->
+      <a class="nav-link" href="cardapio.html">Cardápio</a>
+      <!-- Link para a página do cardápio -->
+      <a class="nav-link" href="pedidos.html">Pedidos</a>
+      <!-- Link para a página de pedidos -->
+      <a class="nav-link" href="pagamento.html">Pagamento</a>
+      <!-- Link para a página de pagamento -->
+    </nav>
+  </header>
+
+  <main>
+    <!-- Conteúdo principal da página -->
+    <section class="hero fade-in-up">
+      <!-- Seção de destaque com animação de entrada -->
+      <div class="hero-content">
+        <!-- Container do conteúdo do herói -->
+        <h2>Bem-vindo à Lanchonete da Unidade Polo</h2>
+        <!-- Título de boas-vindas -->
+        <p>Comida gostosa, feita com carinho e ingredientes frescos. Peça, reserve e retire sem filas!</p>
+        <!-- Descrição breve da proposta da lanchonete -->
+        <div class="hero-actions">
+          <!-- Área com botões de ação -->
+          <a class="btn btn-primary pulse" href="cardapio.html">Ver Cardápio</a>
+          <!-- Botão principal que leva ao cardápio com animação pulsante -->
+          <a class="btn btn-outline" href="pedidos.html">Reservar Pedido</a>
+          <!-- Botão secundário que leva à página de pedidos -->
+        </div>
+      </div>
+      <div class="hero-art">
+        <!-- Área ilustrativa com elementos decorativos -->
+        <div class="bubble bubble-lg"></div>
+        <!-- Bolha grande animada decorativa -->
+        <div class="bubble bubble-md"></div>
+        <!-- Bolha média animada decorativa -->
+        <div class="bubble bubble-sm"></div>
+        <!-- Bolha pequena animada decorativa -->
+      </div>
+    </section>
+
+    <section class="features">
+      <!-- Seção com destaques/benefícios -->
+      <div class="grid">
+        <!-- Grid para organizar os cartões -->
+        <article class="card slide-in">
+          <!-- Cartão com animação de deslizamento -->
+          <h3>Ingredientes frescos</h3>
+          <!-- Título do cartão -->
+          <p>Selecionamos produtores locais para garantir sabor e qualidade todos os dias.</p>
+          <!-- Texto descritivo -->
+        </article>
+
+        <article class="card slide-in delay-1">
+          <!-- Segundo cartão com atraso na animação -->
+          <h3>Reserva sem filas</h3>
+          <!-- Título -->
+          <p>Faça seu pedido online e retire no intervalo sem esperar.</p>
+          <!-- Descrição -->
+        </article>
+
+        <article class="card slide-in delay-2">
+          <!-- Terceiro cartão com mais atraso na animação -->
+          <h3>Promoções da semana</h3>
+          <!-- Título -->
+          <p>Combos com desconto para a turma que não abre mão de um lanche esperto.</p>
+          <!-- Descrição -->
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <!-- Rodapé com informações -->
+    <div class="footer-content">
+      <!-- Container do rodapé -->
+      <p><strong>Unidade Polo</strong> — Rua da Educação, 123 — Arapongas/PR</p>
+      <!-- Endereço da escola -->
+      <p>Horários: 07:30–11:30 e 13:30–17:30 | Contato: (43) 0000-0000</p>
+      <!-- Informações de horário e contato -->
+    </div>
+  </footer>
+
+  <!-- Sem scripts nesta página; animações são feitas via CSS -->
+</body>
+
+</html>
